@@ -6,9 +6,10 @@
 
 </div>
 
-- 👀 I’m interested in creative media, tech innovation, and everything in between  
-- 💞️ I’m looking to collaborate on tech projects, video edits/montages, and multimedia design  
-- 📫 How to reach me: https://taplink.cc/alaadroid
+## Overview & Contact
+- **Focus:** Creative media, tech innovation, and systems-minded engineering.
+- **Collaborations:** Tech projects, video edits/montages, and multimedia design.
+- **Contact:** [taplink.cc/alaadroid](https://taplink.cc/alaadroid)
 
 ## Languages & Tools
 ![Assembly](https://img.shields.io/badge/Assembly-2E333E?style=flat-square&logo=assembly&logoColor=white)
@@ -25,3 +26,9 @@
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 <!--![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)-->
 <!--![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)-->
+
+## Projects
+1. **[system-programming-sis](https://github.com/ALAADROID/system-programming-sis)** — Student Information System in C++17 with PostgreSQL (`libpqxx`), CMake, Docker, and Bash orchestration.
+2. **[OOP-Bank-System](https://github.com/ALAADROID/OOP-Bank-System)** — Java banking simulation covering inheritance, encapsulation, transfers, and overdraft/commission rules.
+3. **[DB-Password-Manager-System](https://github.com/ALAADROID/DB-Password-Manager-System)** — SQL Server / T-SQL relational database design (3NF, 10 tables, views, CTEs, and queries).
+4. **[Caesar-Cipher](https://github.com/ALAADROID/Caesar-Cipher)** — C encryption and decryption CLI supporting uppercase/lowercase shifts and preserving non-alphabetic characters.
